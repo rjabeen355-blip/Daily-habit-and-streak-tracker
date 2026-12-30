@@ -1,0 +1,13 @@
+<resources>
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorPrimaryDark">#3730A3</color>
+    <color name="colorAccent">#F97316</color>
+    <color name="bgScreen">#F8FAFC</color>
+    <color name="bgCard">#FFFFFF</color>
+    <color name="textPrimary">#0F172A</color>
+    <color name="textSecondary">#64748B</color>
+    <color name="streakBadgeBg">#FFF7ED</color>
+    <color name="streakBadgeText">#EA580C</color>
+    <color name="completedGreen">#16A34A</color>
+    <color name="dividerColor">#E2E8F0</color>
+</resources>

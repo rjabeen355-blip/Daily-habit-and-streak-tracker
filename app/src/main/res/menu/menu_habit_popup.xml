@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/pop_complete" android:title="Complete Today (+1 Streak)" />
+    <item android:id="@+id/pop_edit" android:title="Edit Habit" />
+    <item android:id="@+id/pop_reset" android:title="Reset Streak" />
+    <item android:id="@+id/pop_delete" android:title="Delete Habit" />
+</menu>
