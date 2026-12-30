@@ -1,5 +1,0 @@
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:id="@+id/ctx_complete" android:title="Mark Completed Today" />
-    <item android:id="@+id/ctx_edit" android:title="Edit Habit" />
-    <item android:id="@+id/ctx_delete" android:title="Delete Habit" />
-</menu>

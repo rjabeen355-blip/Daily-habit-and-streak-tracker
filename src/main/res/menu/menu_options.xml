@@ -1,8 +1,0 @@
-<menu xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/opt_sync" android:title="Sync Quote &amp; Data" app:showAsAction="never" />
-    <item android:id="@+id/opt_toggle_theme" android:title="Toggle Dark Mode" app:showAsAction="never" />
-    <item android:id="@+id/opt_guide" android:title="Habit Guide (WebView)" app:showAsAction="never" />
-    <item android:id="@+id/opt_profile" android:title="Profile" app:showAsAction="never" />
-    <item android:id="@+id/opt_logout" android:title="Logout" app:showAsAction="never" />
-</menu>
